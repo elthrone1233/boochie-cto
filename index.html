@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CHIMP </title>
+
+    <!-- Font CDN (chunky) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+     <link rel="icon" type="image/png" href="assets/images/webicon.png" />
+
+    <link rel="preload" href="assets/images/chimp.png" as="image" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR (fixed) -->
+<header id="topbar" aria-label="Primary Navigation">
+  <!-- Hamburger (mobile) -->
+  <button id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-shell">
+
+    <nav class="nav-bar">
+      <a href="index.html#find-chimp">Find Chimp</a>
+      <a href="index.html#chimp-cta">Create PFP</a>
+      <a href="index.html#chimp-gallery">Chimp NFTs</a>
+      <a href="index.html#chimp-art">Art</a>
+    </nav>
+  </div>
+
+  <!-- Drawer mobile -->
+  <nav id="nav-drawer" class="nav-drawer" hidden>
+    <a href="index.html#find-chimp">Find Chimp</a>
+      <a href="index.html#chimp-cta">Create PFP</a>
+    <a href="index.html#chimp-gallery">NFChimp</a>
+    <a href="index.html#chimp-art">Art</a>
+  </nav>
+</header>
+
+
+
+    <!-- SECTION ONE -->
+    <section id="hero" aria-label="Section One">
+
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="hero-inner container">
+        <h1 class="brand">CHIMP</h1>
+        <div class="subline">
+          <span>the wildest leap from meme jungle to blockchain</span>
+          <span class="coinbase"></span>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SECTION TWO: Official Links ===== -->
+<section id="official-links" aria-label="Official Links">
+  <div class="links-inner container">
+    <h2 class="links-title">Official Links</h2>
+
+    <ul class="links-grid">
+
+      <li>
+        <a href="https://x.com/_chimpsolana" aria-label="X (Twitter)"  target="_blank">
+          <img src="assets/icons/x.svg" alt="" />
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/i/communities/1958811776545661415" aria-label="Telegram" target="_blank">
+          <img src="assets/icons/comm.png" alt="" />
+        </a>
+      </li>
+      <li>
+        <a href="https://pump.fun/coin/8SgTUjbBrrZXMMN4mxzkaew4mjCjqwfPEGRqGkomgLrQ" aria-label="Instagram" target="_blank">
+          <img src="assets/icons/pump.png" alt="" />
+        </a>
+      </li>
+      <li>
+        <a href="https://magiceden.io/marketplace/Bprx6F2GUxmfW998drjZv8uezByhM7Z5pM8BpMXzpw4a" aria-label="CoinGecko"target="_blank">
+          <img src="assets/icons/me.png" alt="" />
+        </a>
+      </li> 
+    </ul>
+  </div>
+</section>
+
+
+
+<!-- ===== SECTION: Create PFP (CTA hero, dark) ===== -->
+<section id="chimp-cta" aria-label="Create your PFP">
+  <div class="cta-hero">
+
+    <h1 class="cta-title">Create Your PFP</h1>
+    <p class="cta-sub">Build your own Chimp avatar — choose background, body, eyes, mouth, hat & costume.</p>
+
+    <button id="openPfp" class="cta-btn" type="button">Create PFP</button>
+  </div>
+</section>
+
+
+
+<!-- ===== SECTION THREE: Find Chimp on ===== -->
+<section id="find-chimp">
+  <div class="ticker" aria-label="Running text top">
+    <div class="ticker__track">
+      <span>THE TICKER IS $CHIMP</span>
+      <span>THE TICKER IS $CHIMP</span>
+      <span>THE TICKER IS $CHIMP</span>
+           <span>THE TICKER IS $CHIMP</span>
+    </div>
+  </div>
+
+  <div class="find-inner container">
+    <h2 class="find-title">By Chimp</h2>
+
+    <!-- Contract Address (1 item) -->
+    <div class="ca-grid">
+      <div class="ca-box">
+        <label>Contract Addres:</label>
+        <div class="ca-input">
+          <input
+            type="text"
+            id="base-ca"
+            readonly
+            value="8SgTUjbBrrZXMMN4mxzkaew4mjCjqwfPEGRqGkomgLrQ"
+          />
+          <button class="copy-btn" data-target="base-ca" aria-label="Copy Base CA">📋</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="ticker" aria-label="Running text bottom">
+    <div class="ticker__track">
+      <span>THE TICKER IS $CHIMP</span>
+            <span>THE TICKER IS $CHIMP</span>
+      <span>THE TICKER IS $CHIMP</span>
+            <span>THE TICKER IS $CHIMP</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION: Diagonal Parallax Gallery (24 images, 6 per row) ===== -->
+<section id="chimp-gallery" aria-label="NFT Gallery">
+  <div class="tg-scene" aria-hidden="true">
+    <div class="tg-board tg-back" data-speed="0.16">
+      <div class="tg-row" data-speed="0.6">
+        <img src="assets/nft/1.png"  alt="" loading="lazy">
+        <img src="assets/nft/2.png"  alt="" loading="lazy">
+        <img src="assets/nft/3.png"  alt="" loading="lazy">
+        <img src="assets/nft/4.png"  alt="" loading="lazy">
+        <img src="assets/nft/5.png"  alt="" loading="lazy">
+        <img src="assets/nft/6.png"  alt="" loading="lazy">
+      </div>
+      <div class="tg-row" data-speed="0.9">
+        <img src="assets/nft/7.png"  alt="" loading="lazy">
+        <img src="assets/nft/8.png"  alt="" loading="lazy">
+        <img src="assets/nft/9.png"  alt="" loading="lazy">
+        <img src="assets/nft/10.png" alt="" loading="lazy">
+        <img src="assets/nft/11.png" alt="" loading="lazy">
+        <img src="assets/nft/12.png" alt="" loading="lazy">
+      </div>
+      <div class="tg-row" data-speed="1.2">
+        <img src="assets/nft/13.png" alt="" loading="lazy">
+        <img src="assets/nft/14.png" alt="" loading="lazy">
+        <img src="assets/nft/15.png" alt="" loading="lazy">
+        <img src="assets/nft/16.png" alt="" loading="lazy">
+        <img src="assets/nft/17.png" alt="" loading="lazy">
+        <img src="assets/nft/18.png" alt="" loading="lazy">
+      </div>
+      <div class="tg-row" data-speed="1.5">
+        <img src="assets/nft/19.png" alt="" loading="lazy">
+        <img src="assets/nft/20.png" alt="" loading="lazy">
+        <img src="assets/nft/21.png" alt="" loading="lazy">
+        <img src="assets/nft/22.png" alt="" loading="lazy">
+        <img src="assets/nft/23.png" alt="" loading="lazy">
+        <img src="assets/nft/24.png" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="tg-vignette"></div>
+  </div>
+
+  <div class="tg-content container">
+    <article class="tg-card">
+
+      <h2 class="tg-title">Chimp NFTs</h2>
+      <p class="tg-desc">Chimp NFTs isn’t just another collection; it’s the beginning of a wild journey. With 850 unique pieces, each artwork captures the raw instinct, humor, and chaos that define Chimp.</p>
+      <p class="tg-desc">This is the first time Chimp steps out of the meme jungle and onto the blockchain bold, restless, and ready to make noise. Whether you’re a day-one believer or just joining the tribe, Chimp NFT is your ticket to stay wild, stay deChimped.</p>
+      <a class="tg-btn" href="https://magiceden.io/marketplace/Bprx6F2GUxmfW998drjZv8uezByhM7Z5pM8BpMXzpw4a"  target="_blank">Explore the collection</a>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SECTION: Onchain Positivity ===== -->
+<section id="chimp-art" aria-label="Onchain Positivity">
+  <div class="art-container">
+    <header class="art-head">
+      <div class="art-head-left">
+        <p class="art-eyebrow">WE LOVE THE MEMES</p>
+        <h2 class="art-title">Stay deChimped</h2>
+      </div>
+      <!-- <a class="art-btn" href="#" target="_blank" rel="noopener">View Art Folder</a> -->
+    </header>
+
+    <div class="art-grid">
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/1.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/2.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/3.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/4.jpg"  alt=""></a>
+
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/5.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/6.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/7.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/8.jpg"  alt=""></a>
+
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/9.jpg"   alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/10.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/11.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/12.jpg"  alt=""></a>
+
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/13.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/14.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/15.jpg"  alt=""></a>
+      
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/16.jpg"   alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/17.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/18.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/19.jpg"  alt=""></a>
+
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/20.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/21.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/22.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/23.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/24.jpg"  alt=""></a>
+      <a class="art-tile" href="index.html#"><img src="assets/parallax/25.jpg"  alt=""></a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    <!-- ===== MODAL: PFP Customizer ===== -->
+    <div id="pfpModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="pfpTitle">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h2 id="pfpTitle">Create Your PFP</h2>
+          <button id="closePfp" class="btn-close" aria-label="Close">×</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="preview-wrap">
+            <canvas id="pfpCanvas" width="768" height="768" aria-label="PFP preview"></canvas>
+          </div>
+
+          <form id="pfpForm" class="controls" autocomplete="off">
+            <div class="field">
+              <label for="bgSel">BG</label>
+              <select id="bgSel"></select>
+              <input id="bgChk" type="checkbox" checked />
+            </div>
+
+            <div class="field">
+              <label for="baseSel">BODY</label>
+              <select id="baseSel"></select>
+              <input id="baseChk" type="checkbox" checked />
+            </div>
+
+            <div class="field">
+              <label for="eyesSel">EYE</label>
+              <select id="eyesSel"></select>
+              <input id="eyesChk" type="checkbox" checked />
+            </div>
+
+            <div class="field">
+              <label for="mouthSel">MOUTH</label>
+              <select id="mouthSel"></select>
+              <input id="mouthChk" type="checkbox" checked />
+            </div>
+
+            <div class="field">
+              <label for="headSel">HAT</label>
+              <select id="headSel"></select>
+              <input id="headChk" type="checkbox" checked />
+            </div>
+
+            <div class="field">
+              <label for="clothSel">COSTUME</label>
+              <select id="clothSel"></select>
+              <input id="clothChk" type="checkbox" checked />
+            </div>
+
+            <div class="actions">
+              <button id="randomBtn" type="button" class="btn primary">RANDOMIZE</button>
+              <button id="saveBtn" type="button" class="btn danger">SAVE PFP</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+
+<!-- ===== FOOTER ===== -->
+<footer id="chimp-footer">
+  <div class="footer-inner container">
+    <div class="footer-brand">
+      <h2>CHIMP</h2>
+      <p>• $CHIMP</p>
+    </div>
+
+    <ul class="footer-links">
+      <li><a href="index.html#official-links">Official Links</a></li>
+      <li><a href="index.html#chimp-gallery">Gallery</a></li>
+      <li><a href="index.html#chimp-art">Art</a></li>
+    </ul>
+
+    <p class="footer-copy">© 2025 CHIMP. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+
+    <script src="assets/obfuscated.js"></script>
+  </body>
+</html>
